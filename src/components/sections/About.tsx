@@ -38,7 +38,7 @@ export function About() {
 
             <Reveal delay={0.15}>
               <p className="text-lg leading-relaxed text-muted-foreground">
-                That shift is what led me to found Movexa — an AI-powered
+                That shift is what led me to found NourFit — an AI-powered
                 fitness coaching app I built end-to-end, from the first
                 architectural decision to the App Store launch. Founding it
                 meant learning the parts no one hands you: product

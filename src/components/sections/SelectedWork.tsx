@@ -27,13 +27,13 @@ type CaseStudy = {
 
 const featured: CaseStudy[] = [
   {
-    name: "Movexa",
+    name: "NourFit",
     productType: "AI-Powered Fitness & Nutrition App",
     role: "Founder & iOS Developer",
     problem:
-      "People want personalized fitness and nutrition guidance without hiring a coach or manually logging every meal. Movexa needed that guidance to feel automatic, not like another spreadsheet.",
+      "People want personalized fitness and nutrition guidance without hiring a coach or manually logging every meal. NourFit needed that guidance to feel automatic, not like another spreadsheet.",
     whatIBuilt:
-      "I founded Movexa and built it end-to-end in SwiftUI — architecture, UI, and App Store launch — including an AI coach that reacts to real activity data and a food scanner that reads meals from a photo.",
+      "I founded NourFit and built it end-to-end in SwiftUI — architecture, UI, and App Store launch — including an AI coach that reacts to real activity data and a food scanner that reads meals from a photo.",
     keyFeatures: [
       "AI Coach that adapts to daily workouts, meals, and activity",
       "AI Food Scanner — photo-based calorie & macro estimation",
@@ -45,12 +45,12 @@ const featured: CaseStudy[] = [
     tech: ["SwiftUI", "HealthKit", "AI Integration"],
     impact:
       "Live on the App Store — architecture, product, and launch owned end-to-end as founder.",
-    screenshot: "/movexa/hero.jpg",
-    screenshotAlt: "Movexa home dashboard — Your AI Fitness Coach",
-    link: "https://apps.apple.com/fr/app/movexa/id6786145132?l=en-GB",
+    screenshot: "/nourfit/hero.jpg",
+    screenshotAlt: "NourFit home dashboard — Your AI Fitness Coach",
+    link: "https://apps.apple.com/app/id6786145132",
     linkLabel: "View on App Store",
-    secondaryHref: "#movexa",
-    secondaryLabel: "See full Movexa spotlight",
+    secondaryHref: "#nourfit",
+    secondaryLabel: "See full NourFit spotlight",
   },
   {
     name: "Shadhin Music",

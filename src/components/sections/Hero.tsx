@@ -57,7 +57,7 @@ export function Hero() {
               </Button>
             </div>
             <p className="text-sm text-muted-foreground">
-              7 apps shipped to the App Store · Founder of Movexa, built
+              7 apps shipped to the App Store · Founder of NourFit, built
               end-to-end.
             </p>
           </div>

@@ -99,7 +99,7 @@ export default function StyleGuidePage() {
           <SectionHeading eyebrow="Labels" title="Badges" />
           <div className="flex flex-wrap gap-3">
             <Badge>
-              <Sparkles className="size-3" /> Founder of Movexa
+              <Sparkles className="size-3" /> Founder of NourFit
             </Badge>
             <Badge>Senior Software Engineer (iOS)</Badge>
             <Badge>Available for select work</Badge>
@@ -116,7 +116,7 @@ export default function StyleGuidePage() {
             <Card>
               <h3 className="text-sm font-semibold">Product</h3>
               <p className="mt-2 text-sm text-muted-foreground">
-                Founding and building Movexa end to end.
+                Founding and building NourFit end to end.
               </p>
             </Card>
             <Card>

@@ -21,7 +21,7 @@ const stages = [
   },
   {
     icon: Rocket,
-    title: "Founder of Movexa",
+    title: "Founder of NourFit",
     description:
       "Took full ownership — of the product, the risk, and the outcome. Not just building the thing, but deciding what it should be.",
   },

@@ -3,7 +3,7 @@ import { Footer } from "@/components/layout/Footer";
 import { Hero } from "@/components/sections/Hero";
 import { Trust } from "@/components/sections/Trust";
 import { Services } from "@/components/sections/Services";
-import { Movexa } from "@/components/sections/Movexa";
+import { NourFit } from "@/components/sections/NourFit";
 import { SelectedWork } from "@/components/sections/SelectedWork";
 import { HowIWork } from "@/components/sections/HowIWork";
 import { TechnicalExpertise } from "@/components/sections/TechnicalExpertise";
@@ -20,7 +20,7 @@ export default function Home() {
         <Hero />
         <Trust />
         <Services />
-        <Movexa />
+        <NourFit />
         <SelectedWork />
         <HowIWork />
         <TechnicalExpertise />

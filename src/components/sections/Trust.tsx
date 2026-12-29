@@ -64,8 +64,9 @@ export function Trust() {
             <Quote className="size-5 text-muted-foreground" />
             <p className="max-w-md text-sm leading-relaxed text-muted-foreground">
               Client testimonials will appear here as projects are
-              completed. In the meantime, Movexa and Shadhin Music are both
-              live on the App Store, so you can check them yourself.
+              completed. In the meantime, NourFit (formerly Movexa) and
+              Shadhin Music are both live on the App Store, so you can check
+              them yourself.
             </p>
             <a
               href="#work"

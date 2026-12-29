@@ -8,8 +8,8 @@ const links = [
   { label: "GitHub", href: "https://github.com/mdmarufprodhan" },
   { label: "Email", href: "mailto:maruf.md.prodhan@gmail.com" },
   {
-    label: "Movexa",
-    href: "https://apps.apple.com/fr/app/movexa/id6786145132?l=en-GB",
+    label: "NourFit",
+    href: "https://apps.apple.com/app/id6786145132",
   },
 ];
 
@@ -26,7 +26,7 @@ export function Footer() {
               Founder &amp; Product Builder
             </p>
             <p className="mt-0.5 text-sm text-muted-foreground">
-              Founder of Movexa · Senior Software Engineer (iOS)
+              Founder of NourFit · Senior Software Engineer (iOS)
             </p>
           </div>
 
