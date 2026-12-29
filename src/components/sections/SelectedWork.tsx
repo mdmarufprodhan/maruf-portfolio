@@ -29,7 +29,7 @@ const featured: CaseStudy[] = [
   {
     name: "NourFit",
     productType: "AI-Powered Fitness & Nutrition App",
-    role: "Founder & iOS Developer",
+    role: "Founder & Senior Software Engineer (iOS)",
     problem:
       "People want personalized fitness and nutrition guidance without hiring a coach or manually logging every meal. NourFit needed that guidance to feel automatic, not like another spreadsheet.",
     whatIBuilt:
