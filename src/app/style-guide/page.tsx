@@ -101,7 +101,7 @@ export default function StyleGuidePage() {
             <Badge>
               <Sparkles className="size-3" /> Founder of Movexa
             </Badge>
-            <Badge>iOS Developer</Badge>
+            <Badge>Senior Software Engineer (iOS)</Badge>
             <Badge>Available for select work</Badge>
           </div>
         </section>

@@ -12,9 +12,9 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const title = "Md Maruf Prodhan — iOS Developer for Startups & Businesses";
+const title = "Md Maruf Prodhan — Senior Software Engineer (iOS)";
 const description =
-  "iOS developer for startups and businesses — Swift & SwiftUI apps, idea to App Store launch, with AI integrations. Available for freelance and agency work.";
+  "Senior Software Engineer (iOS) building Swift & SwiftUI apps for startups and businesses, idea to App Store, with AI. Open to freelance and agency work.";
 const siteUrl = "https://mdmarufprodhan.github.io/maruf-portfolio";
 const ogImageUrl = `${siteUrl}/og.png`;
 
@@ -22,6 +22,8 @@ export const metadata: Metadata = {
   title,
   description,
   keywords: [
+    "Senior Software Engineer iOS",
+    "Senior iOS Engineer",
     "iOS developer",
     "Swift developer",
     "SwiftUI developer",
@@ -63,7 +65,7 @@ const personJsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Md Maruf Prodhan",
-  jobTitle: "iOS Developer",
+  jobTitle: "Senior Software Engineer (iOS)",
   description,
   url: siteUrl,
   address: {

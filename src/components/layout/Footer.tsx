@@ -26,7 +26,7 @@ export function Footer() {
               Founder &amp; Product Builder
             </p>
             <p className="mt-0.5 text-sm text-muted-foreground">
-              Founder of Movexa · iOS Developer
+              Founder of Movexa · Senior Software Engineer (iOS)
             </p>
           </div>
 

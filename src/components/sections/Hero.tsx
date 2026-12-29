@@ -35,7 +35,7 @@ export function Hero() {
           </Reveal>
 
           <Reveal delay={0.1}>
-            <Badge>iOS Developer &amp; Startup Founder</Badge>
+            <Badge>Senior Software Engineer (iOS) &amp; Startup Founder</Badge>
           </Reveal>
         </div>
 

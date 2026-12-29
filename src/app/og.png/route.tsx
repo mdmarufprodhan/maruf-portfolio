@@ -34,7 +34,7 @@ export async function GET() {
             color: "#8a8a93",
           }}
         >
-          iOS Developer for Startups &amp; Businesses
+          Senior Software Engineer (iOS)
         </div>
         <div
           style={{
