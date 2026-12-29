@@ -23,9 +23,6 @@ export function Footer() {
               Md Maruf Prodhan
             </p>
             <p className="mt-2 text-sm text-muted-foreground">
-              Founder &amp; Product Builder
-            </p>
-            <p className="mt-0.5 text-sm text-muted-foreground">
               Founder of NourFit · Senior Software Engineer (iOS)
             </p>
           </div>

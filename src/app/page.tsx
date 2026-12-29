@@ -8,8 +8,6 @@ import { SelectedWork } from "@/components/sections/SelectedWork";
 import { HowIWork } from "@/components/sections/HowIWork";
 import { TechnicalExpertise } from "@/components/sections/TechnicalExpertise";
 import { About } from "@/components/sections/About";
-import { FounderJourney } from "@/components/sections/FounderJourney";
-import { Philosophy } from "@/components/sections/Philosophy";
 import { Contact } from "@/components/sections/Contact";
 
 export default function Home() {
@@ -25,8 +23,6 @@ export default function Home() {
         <HowIWork />
         <TechnicalExpertise />
         <About />
-        <FounderJourney />
-        <Philosophy />
         <Contact />
       </main>
       <Footer />

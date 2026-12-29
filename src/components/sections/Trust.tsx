@@ -1,4 +1,3 @@
-import { Quote } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
@@ -6,12 +5,11 @@ import { Reveal } from "@/components/ui/Reveal";
 const stats = [
   { value: "4+", label: "Years of production iOS development" },
   { value: "7", label: "Apps shipped to the App Store" },
-  { value: "2", label: "Live, verifiable App Store listings" },
 ];
 
 const workedWith = [
   { name: "Shadhin Music Ltd", location: "Dhaka, Bangladesh" },
-  { name: "Devastation 39", location: "Remote, USA" },
+  { name: "Devstation 39", location: "Remote, USA" },
   { name: "Reserveit BD", location: "Dhaka, Bangladesh" },
 ];
 
@@ -27,7 +25,7 @@ export function Trust() {
         />
 
         <Reveal className="mt-16">
-          <div className="grid grid-cols-1 gap-8 sm:grid-cols-3">
+          <div className="grid grid-cols-1 gap-8 sm:grid-cols-2">
             {stats.map((stat) => (
               <div key={stat.label} className="flex flex-col gap-1">
                 <span className="text-4xl font-semibold tracking-tight sm:text-5xl">
@@ -56,24 +54,6 @@ export function Trust() {
                 </div>
               ))}
             </div>
-          </div>
-        </Reveal>
-
-        <Reveal delay={0.1}>
-          <div className="mt-10 flex flex-col items-center gap-4 rounded-xl border border-dashed border-border bg-muted/30 p-8 text-center sm:p-10">
-            <Quote className="size-5 text-muted-foreground" />
-            <p className="max-w-md text-sm leading-relaxed text-muted-foreground">
-              Client testimonials will appear here as projects are
-              completed. In the meantime, NourFit (formerly Movexa) and
-              Shadhin Music are both live on the App Store, so you can check
-              them yourself.
-            </p>
-            <a
-              href="#work"
-              className="text-sm font-medium text-foreground transition-colors duration-200 hover:text-accent"
-            >
-              See the case studies →
-            </a>
           </div>
         </Reveal>
       </Container>

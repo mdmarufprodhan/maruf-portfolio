@@ -30,7 +30,7 @@ export function About() {
               <p className="text-lg leading-relaxed text-muted-foreground">
                 Over time, my role expanded from writing features to owning
                 UI, architecture, and product decisions — on apps like
-                Reserveit BD and an AI assistant product at Devastation 39.
+                Reserveit BD and an AI assistant product at Devstation 39.
                 The question stopped being &ldquo;how do I build
                 this&rdquo; and became &ldquo;how should this work.&rdquo;
               </p>
