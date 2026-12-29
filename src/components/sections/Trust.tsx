@@ -64,14 +64,14 @@ export function Trust() {
             <Quote className="size-5 text-muted-foreground" />
             <p className="max-w-md text-sm leading-relaxed text-muted-foreground">
               Client testimonials will appear here as projects are
-              completed. In the meantime, every case study above is backed
-              by a real, verifiable App Store listing.
+              completed. In the meantime, Movexa and Shadhin Music are both
+              live on the App Store, so you can check them yourself.
             </p>
             <a
               href="#work"
               className="text-sm font-medium text-foreground transition-colors duration-200 hover:text-accent"
             >
-              See verified case studies →
+              See the case studies →
             </a>
           </div>
         </Reveal>

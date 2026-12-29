@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowUpRight, CreditCard } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/Reveal";
 import { withBasePath } from "@/lib/utils";
@@ -129,20 +129,6 @@ export function Movexa() {
                 </span>
               </div>
             ))}
-
-            <div className="flex shrink-0 snap-start flex-col gap-3">
-              <div className="flex h-[380px] w-[176px] flex-col items-center justify-center gap-3 rounded-2xl border border-dashed border-white/15 bg-white/[0.03] px-6 text-center sm:h-[480px] sm:w-[222px]">
-                <CreditCard className="size-6 text-white/30" />
-                <p className="text-xs text-white/40">
-                  Screenshot placeholder
-                  <br />
-                  Add the subscription / paywall screen here
-                </p>
-              </div>
-              <span className="font-mono text-xs uppercase tracking-wider text-white/50">
-                Subscription
-              </span>
-            </div>
           </div>
         </Reveal>
       </Container>

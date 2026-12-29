@@ -16,7 +16,7 @@ const title = "Md Maruf Prodhan — iOS Developer for Startups & Businesses";
 const description =
   "iOS developer for startups and businesses — Swift & SwiftUI apps, idea to App Store launch, with AI integrations. Available for freelance and agency work.";
 const siteUrl = "https://mdmarufprodhan.github.io/maruf-portfolio";
-const ogImageUrl = `${siteUrl}/og`;
+const ogImageUrl = `${siteUrl}/og.png`;
 
 export const metadata: Metadata = {
   title,
