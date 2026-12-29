@@ -41,7 +41,7 @@ const steps = [
 
 export function HowIWork() {
   return (
-    <section id="process" className="py-24 sm:py-32">
+    <section id="process" className="py-16 sm:py-32">
       <Container>
         <SectionHeading
           eyebrow="How I Work"

@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import { ArrowUpRight, Send } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -32,10 +33,21 @@ function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
 }
 
 export function Contact() {
+  const [copied, setCopied] = useState(false);
+
+  async function copyEmail() {
+    try {
+      await navigator.clipboard.writeText(CONTACT_EMAIL);
+      setCopied(true);
+    } catch {
+      setCopied(false);
+    }
+  }
+
   return (
     <section
       id="contact"
-      className="relative isolate overflow-hidden py-24 sm:py-32"
+      className="relative isolate overflow-hidden py-16 sm:py-32"
     >
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute bottom-0 left-1/2 h-[28rem] w-[52rem] -translate-x-1/2 rounded-full bg-accent/15 blur-[130px] dark:bg-accent/20" />
@@ -134,6 +146,14 @@ export function Contact() {
               <p className="text-sm text-muted-foreground">
                 Prefer email or social?
               </p>
+              <div className="flex flex-wrap items-center justify-center gap-2">
+                <span className="select-all break-all text-sm font-medium">
+                  {CONTACT_EMAIL}
+                </span>
+                <Button variant="ghost" size="sm" type="button" onClick={copyEmail}>
+                  <span aria-live="polite">{copied ? "Copied" : "Copy"}</span>
+                </Button>
+              </div>
               <div className="flex flex-wrap items-center justify-center gap-4">
                 <Button
                   href={`mailto:${CONTACT_EMAIL}`}

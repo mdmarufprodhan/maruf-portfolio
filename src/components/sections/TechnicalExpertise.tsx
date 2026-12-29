@@ -66,7 +66,7 @@ const categories = [
 
 export function TechnicalExpertise() {
   return (
-    <section id="expertise" className="py-24 sm:py-32">
+    <section id="expertise" className="py-16 sm:py-32">
       <Container>
         <SectionHeading
           eyebrow="Technical Expertise"
@@ -82,7 +82,7 @@ export function TechnicalExpertise() {
                   <category.icon className="size-4 text-accent" />
                   <h3 className="text-sm font-semibold">{category.title}</h3>
                 </div>
-                <ul className="flex flex-col gap-2">
+                <ul className="flex flex-row flex-wrap gap-x-4 gap-y-2 sm:flex-col sm:flex-nowrap">
                   {category.skills.map((skill) => (
                     <li
                       key={skill}

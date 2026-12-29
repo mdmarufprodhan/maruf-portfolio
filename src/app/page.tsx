@@ -16,10 +16,10 @@ export default function Home() {
       <Navbar />
       <main id="main-content" className="flex-1">
         <Hero />
-        <Trust />
-        <Services />
-        <NourFit />
         <SelectedWork />
+        <NourFit />
+        <Services />
+        <Trust />
         <HowIWork />
         <TechnicalExpertise />
         <About />

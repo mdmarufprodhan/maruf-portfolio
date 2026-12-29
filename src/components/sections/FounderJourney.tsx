@@ -29,7 +29,7 @@ const stages = [
 
 export function FounderJourney() {
   return (
-    <section id="journey" className="py-24 sm:py-32">
+    <section id="journey" className="py-16 sm:py-32">
       <Container>
         <SectionHeading
           eyebrow="Founder Journey"

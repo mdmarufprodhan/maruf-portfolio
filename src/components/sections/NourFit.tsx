@@ -34,11 +34,6 @@ const screens = [
     label: "Fitness",
   },
   {
-    src: "/nourfit/apple-health.jpg",
-    alt: "NourFit Apple Health sync — steps, calories, and heart rate",
-    label: "Health Sync",
-  },
-  {
     src: "/nourfit/ramadan-mode.jpg",
     alt: "NourFit Ramadan Mode — fasting tracker and prayer times",
     label: "Personalized Experiences",

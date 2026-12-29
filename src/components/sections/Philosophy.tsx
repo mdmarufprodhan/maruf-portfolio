@@ -14,7 +14,7 @@ const principles = [
 
 export function Philosophy() {
   return (
-    <section id="philosophy" className="py-24 sm:py-32">
+    <section id="philosophy" className="py-16 sm:py-32">
       <Container>
         <Reveal>
           <span className="font-mono text-xs uppercase tracking-wider text-muted-foreground">

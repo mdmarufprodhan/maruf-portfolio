@@ -5,7 +5,7 @@ import { Reveal } from "@/components/ui/Reveal";
 
 export function About() {
   return (
-    <section id="about" className="py-24 sm:py-32">
+    <section id="about" className="py-16 sm:py-32">
       <Container>
         <div className="max-w-3xl">
           <Reveal>

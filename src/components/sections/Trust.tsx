@@ -15,7 +15,7 @@ const workedWith = [
 
 export function Trust() {
   return (
-    <section id="trust" className="border-t border-border py-24 sm:py-32">
+    <section id="trust" className="border-t border-border py-16 sm:py-32">
       <Container>
         <SectionHeading
           eyebrow="Trust &amp; Credibility"

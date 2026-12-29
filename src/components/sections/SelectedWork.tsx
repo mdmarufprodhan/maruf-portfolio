@@ -202,6 +202,7 @@ function FeaturedCaseStudy({
               </p>
             </FieldBlock>
 
+            <div className="hidden sm:block">
             <FieldBlock label="Key Features">
               <ul className="flex flex-col gap-1.5">
                 {study.keyFeatures.map((feature) => (
@@ -215,6 +216,7 @@ function FeaturedCaseStudy({
                 ))}
               </ul>
             </FieldBlock>
+            </div>
           </div>
 
           <div className="flex flex-wrap gap-2">
@@ -292,6 +294,7 @@ function AdditionalCaseStudy({ study }: { study: CaseStudy }) {
             {study.whatIBuilt}
           </p>
         </FieldBlock>
+        <div className="hidden sm:block">
         <FieldBlock label="Key Features">
           <ul className="flex flex-col gap-1.5">
             {study.keyFeatures.map((feature) => (
@@ -305,6 +308,7 @@ function AdditionalCaseStudy({ study }: { study: CaseStudy }) {
             ))}
           </ul>
         </FieldBlock>
+        </div>
       </div>
 
       {study.impact && (
@@ -324,7 +328,7 @@ function AdditionalCaseStudy({ study }: { study: CaseStudy }) {
 
 export function SelectedWork() {
   return (
-    <section id="work" className="py-24 sm:py-32">
+    <section id="work" className="py-16 sm:py-32">
       <Container>
         <SectionHeading
           eyebrow="Case Studies"

@@ -67,7 +67,7 @@ const services = [
 
 export function Services() {
   return (
-    <section id="services" className="py-24 sm:py-32">
+    <section id="services" className="py-16 sm:py-32">
       <Container>
         <SectionHeading
           eyebrow="Services"
