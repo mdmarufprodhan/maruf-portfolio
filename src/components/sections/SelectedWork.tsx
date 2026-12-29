@@ -55,7 +55,7 @@ const featured: CaseStudy[] = [
   {
     name: "Shadhin Music",
     productType: "Music & Podcast Streaming App",
-    role: "Senior iOS Developer",
+    role: "Senior Software Engineer (iOS)",
     problem:
       "Shadhin Music needed to keep a large, already-live streaming app running smoothly for daily users while opening new monetization paths through telco billing partnerships.",
     whatIBuilt:
